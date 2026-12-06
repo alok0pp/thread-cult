@@ -1,0 +1,14 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+
+# Local env / secrets — kabhi GitHub par mat bhejo
+.env
+.env.*
+!.env.example
